@@ -11,9 +11,9 @@ Kyle Marshall, Ariana Kim, Pilar Carrera<br>
 ## 1 - Game Overview
 Quasar is an action platformer focused around altering the environment to survive in fast-paced 2D stages. Drawing inspiration from Super Mario Galaxy 2, Quasar will add a dimension of speed and quick reactions to platforming with altering gravity. In this autorunner, players must jump their way through a series of stages using their ability to alter the “phase” of nearby obstacles, to move them in and out of reality, while dealing with a gravity field that is constantly in flux.
 
-Platform: Desktop, itch.io
-Genre: Action Platformer
-Rating: E
+Platform: Desktop, itch.io<br>
+Genre: Action Platformer<br>
+Rating: E<br>
 
 ## 2 - Game Features
 * Automatic forward movement, with 2 actions: jump, and “Phase Change”.
