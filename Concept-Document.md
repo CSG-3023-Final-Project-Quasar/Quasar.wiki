@@ -3,11 +3,11 @@ Kyle Marshall, Ariana Kim, Pilar Carrera<br>
 
 ## Contents
 
-1. [Game Overview](#1--game-overview)
-2. [Game Features](#2--game-features)
+1. [Game Overview](#1---game-overview)
+2. [Game Features](#2---game-features)
     1. [Unique Selling Points](#21---unique-selling-points)
-3. [Game Objectives](#3--game-objectives)
-4. [Game Synopsis](#4--game-synopsis)
+3. [Game Objectives](#3---game-objectives)
+4. [Game Synopsis](#4---game-synopsis)
 
 ***
 
